@@ -48,7 +48,7 @@ You may also override the path to the test262-runner and the path to the test262
 ## Options
 
 ```text
-usage: main.py [-h] -j PATH [-t PATH] [-p PATTERN] [-c CONCURRENCY] [--timeout TIMEOUT] [--memory-limit MEMORY_LIMIT] [--json] [--per-file PATH] [-s | -v] [-f] [--parse-only] [--ignore IGNORE] [--forward-stderr] [--summary] [--debug]
+usage: main.py [-h] -j PATH [-t PATH] [-p PATTERN] [-c CONCURRENCY] [--timeout TIMEOUT] [--memory-limit MEMORY_LIMIT] [--json] [--per-file PATH] [-s | -v] [-f] [--parse-only] [--ignore IGNORE] [--forward-stderr] [--summary]
 
 Run the test262 ECMAScript test suite with Ladybird's LibJS
 
@@ -74,7 +74,6 @@ options:
   --ignore IGNORE       ignore any tests matching the glob
   --forward-stderr      forward all stderr output to the stderr of the script
   --summary             only show the top level results
-  --debug               enable debug logging of the runner
 ```
 
 ## Results

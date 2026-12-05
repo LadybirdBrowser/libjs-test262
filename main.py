@@ -564,21 +564,12 @@ def main() -> None:
         action="store_true",
         help="only show the top level results",
     )
-    parser.add_argument(
-        "--debug",
-        action="store_true",
-        help="enable debug logging of the runner",
-    )
 
     args = parser.parse_args()
 
     extra_runner_options = []
     if args.parse_only:
         extra_runner_options.append("--parse-only")
-    if args.debug:
-        extra_runner_options.append("--debug")
-        # We have to enable forward_stderr else the logs won't show up
-        args.forward_stderr = True
 
     runner = Runner(
         Path(args.libjs_test262_runner).resolve(),
